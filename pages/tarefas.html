@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="/style.css">
+    <title>Dashboard</title>
+</head>
+
+<body>
+    <div class="menu">
+        <header>
+            <img class="img-logo" src="/Assets/IMG/logo.png" alt="Logo">
+            <span class="name">NEXUS</span>
+        </header>
+
+        <nav class="items">
+            <ul>
+                <li>
+                    <a href="/index.html">
+                        <i data-lucide="layout-dashboard"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a class="ativo" href="/pages/tarefas.html">
+                        <i data-lucide="check-square"></i>
+                        <span>Tarefas</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/pages/projetos.html">
+                        <i data-lucide="folder-kanban"></i>
+                        <span>Projetos</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/pages/agenda.html">
+                        <i data-lucide="calendar-days"></i>
+                        <span>Agenda</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/pages/anotacoes.html">
+                        <i data-lucide="notebook-pen"></i>
+                        <span>Anotações</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/pages/estatisticas.html">
+                        <i data-lucide="chart-no-axes-combined"></i>
+                        <span>Estatísticas</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/pages/equipe.html">
+                        <i data-lucide="users"></i>
+                        <span>Equipe</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/pages/ia.html">
+                        <i data-lucide="bot"></i>
+                        <span>IA & Automações</span>
+                    </a>
+                </li>
+            </ul>
+
+            <hr>
+
+            <ul>
+                <li>
+                    <a href="">
+                        <i data-lucide="settings"></i>
+                        <span>Configurações</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="">
+                        <i data-lucide="circle-help"></i>
+                        <span>Ajuda</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <aside class="card">
+            <nav class="rocket">
+                <i data-lucide="rocket"></i>
+            </nav>
+            <span class="desc">Sua produtividade em outro nível!</span>
+
+            <button class="explorar">
+                Explorar recursos
+                <i data-lucide="chevron-right"></i>
+            </button>
+        </aside>
+    </div>
+    <div class="container">
+
+        <div class="topo">
+            <div class="pesquisa">
+                <i data-lucide="search"></i>
+                <input class="input-pesquisa" type="text" placeholder="Buscar no Nexus...">
+            </div>
+
+            <div class="items-header">
+                <i data-lucide="bell"></i>
+                <img class="img-perfil" src="/Assets/IMG/perfil.png" alt="perfil">
+                <i data-lucide="chevron-down"></i>
+            </div>
+        </div>
+
+        <div class="header-tarefas">
+            <i class="icon-tarefa" data-lucide="list-checks"></i>
+            <div class="text-taf">
+                <span class="titulo">Minhas Tarefas</span>
+                <span class="subtitulo">Organize suas atividades e acompanhe seu progresso.</span>
+            </div>
+            <button class="nova-tarefa">
+                <i data-lucide="plus"></i>
+                Nova Tarefa
+            </button>
+        </div>
+
+        <div class="indicadores">
+            <div class="items-taf">
+                <i class="icon-tot-taf" data-lucide="check"></i>
+                <div class="texto-items">
+                    <span class="t1">Total</span>
+                    <span class="t2">24</span>
+                </div>
+            </div>
+            <div class="items-taf">
+                <i class="icon-pen-taf" data-lucide="clock"></i>
+                <div class="texto-items">
+                    <span class="t1">Pendentes</span>
+                    <span class="t2">12</span>
+                </div>
+            </div>
+            <div class="items-taf">
+                <i class="icon-and-taf" data-lucide="loader-circle"></i>
+                <div class="texto-items">
+                    <span class="t1">Em andamento</span>
+                    <span class="t2">7</span>
+                </div>
+            </div>
+            <div class="items-taf">
+                <i class="icon-con-taf" data-lucide="check-circle"></i>
+                <div class="texto-items">
+                    <span class="t1">Concluídas</span>
+                    <span class="t2">5</span>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- PESQUISA E FILTROS -->
+        <section class="area-filtros">
+
+            <div class="pesquisa-tarefas">
+                <i data-lucide="search"></i>
+                <input type="text" placeholder="Buscar tarefas...">
+            </div>
+
+            <div class="filtros">
+                <button class="filtro ativo">Todas</button>
+                <button class="filtro">Pendentes</button>
+                <button class="filtro">Em andamento</button>
+                <button class="filtro">Concluídas</button>
+            </div>
+
+            <button class="btn-filtros">
+                <i data-lucide="sliders-horizontal"></i>
+                Filtros
+            </button>
+
+        </section>
+
+        <!-- LISTA DE TAREFAS -->
+        <section class="lista-tarefas">
+
+            <div class="cabecalho-lista">
+                <h2>Lista de tarefas</h2>
+                <span>24 tarefas no total</span>
+            </div>
+
+            <div class="tabela-tarefas">
+
+                <!-- CABEÇALHO -->
+                <div class="linha-tabela cabecalho-tabela">
+                    <span>Tarefa</span>
+                    <span>Projeto</span>
+                    <span>Prioridade</span>
+                    <span>Prazo</span>
+                    <span>Ações</span>
+                </div>
+
+                <!-- TAREFA 1 -->
+                <div class="linha-tabela">
+                    <div class="info-tarefa">
+                        <span class="status-tarefa pendente"></span>
+                        <div>
+                            <h3>Finalizar protótipo do Nexus</h3>
+                            <p>Concluir o design da página de tarefas</p>
+                        </div>
+                    </div>
+
+                    <span class="projeto-tarefa">Nexus</span>
+
+                    <span class="prioridade alta">Alta</span>
+
+                    <span class="prazo-tarefa">Hoje</span>
+
+                    <button class="acao-tarefa">
+                        <i data-lucide="ellipsis"></i>
+                    </button>
+                </div>
+
+                <!-- TAREFA 2 -->
+                <div class="linha-tabela">
+                    <div class="info-tarefa">
+                        <span class="status-tarefa andamento"></span>
+                        <div>
+                            <h3>Estudar JavaScript avançado</h3>
+                            <p>Revisar funções e manipulação do DOM</p>
+                        </div>
+                    </div>
+
+                    <span class="projeto-tarefa">Estudos</span>
+
+                    <span class="prioridade media">Média</span>
+
+                    <span class="prazo-tarefa">Amanhã</span>
+
+                    <button class="acao-tarefa">
+                        <i data-lucide="ellipsis"></i>
+                    </button>
+                </div>
+
+                <!-- TAREFA 3 -->
+                <div class="linha-tabela">
+                    <div class="info-tarefa">
+                        <span class="status-tarefa pendente"></span>
+                        <div>
+                            <h3>Atualizar portfólio</h3>
+                            <p>Adicionar os novos projetos</p>
+                        </div>
+                    </div>
+
+                    <span class="projeto-tarefa">Portfólio</span>
+
+                    <span class="prioridade baixa">Baixa</span>
+
+                    <span class="prazo-tarefa">12 Dez</span>
+
+                    <button class="acao-tarefa">
+                        <i data-lucide="ellipsis"></i>
+                    </button>
+                </div>
+
+                <!-- TAREFA 4 -->
+                <div class="linha-tabela">
+                    <div class="info-tarefa">
+                        <span class="status-tarefa concluida"></span>
+                        <div>
+                            <h3>Revisar documentação</h3>
+                            <p>Organizar os requisitos do projeto</p>
+                        </div>
+                    </div>
+
+                    <span class="projeto-tarefa">Nexus</span>
+
+                    <span class="prioridade alta">Alta</span>
+
+                    <span class="prazo-tarefa">14 Dez</span>
+
+                    <button class="acao-tarefa">
+                        <i data-lucide="ellipsis"></i>
+                    </button>
+                </div>
+
+                <!-- TAREFA 5 -->
+                <div class="linha-tabela">
+                    <div class="info-tarefa">
+                        <span class="status-tarefa andamento"></span>
+                        <div>
+                            <h3>Planejar próxima sprint</h3>
+                            <p>Definir as próximas etapas</p>
+                        </div>
+                    </div>
+
+                    <span class="projeto-tarefa">Nexus</span>
+
+                    <span class="prioridade media">Média</span>
+
+                    <span class="prazo-tarefa">15 Dez</span>
+
+                    <button class="acao-tarefa">
+                        <i data-lucide="ellipsis"></i>
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- PAGINAÇÃO -->
+            <div class="paginacao">
+
+                <span>Mostrando 1–5 de 24 tarefas</span>
+
+                <div class="controles-paginacao">
+                    <button class="pagina-seta">
+                        <i data-lucide="chevron-left"></i>
+                    </button>
+
+                    <button class="pagina ativo">1</button>
+                    <button class="pagina">2</button>
+                    <button class="pagina">3</button>
+
+                    <button class="pagina-seta">
+                        <i data-lucide="chevron-right"></i>
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+        <span>© 2026 NEXUS. Todos os direitos reservados.</span>
+
+        <div class="links-footer">
+            <a href="#">Privacidade</a>
+            <a href="#">Termos de uso</a>
+            <a href="#">Ajuda</a>
+        </div>
+    </footer>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Dashboard</title>
+</head>
+
+<body>
+    <div class="menu">
+        <header>
+            <img class="img-logo" src="./Assets/IMG/logo.png" alt="Logo">
+            <span class="name">NEXUS</span>
+        </header>
+
+        <nav class="items">
+            <ul>
+                <li>
+                    <a class="ativo" href="./index.html">
+                        <i data-lucide="layout-dashboard"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/tarefas.html">
+                        <i data-lucide="check-square"></i>
+                        <span>Tarefas</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/projetos.html">
+                        <i data-lucide="folder-kanban"></i>
+                        <span>Projetos</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/agenda.html">
+                        <i data-lucide="calendar-days"></i>
+                        <span>Agenda</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/anotacoes.html">
+                        <i data-lucide="notebook-pen"></i>
+                        <span>Anotações</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/estatisticas.html">
+                        <i data-lucide="chart-no-axes-combined"></i>
+                        <span>Estatísticas</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/equipe.html">
+                        <i data-lucide="users"></i>
+                        <span>Equipe</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/ia.html">
+                        <i data-lucide="bot"></i>
+                        <span>IA & Automações</span>
+                    </a>
+                </li>
+            </ul>
+
+            <hr>
+
+            <ul>
+                <li>
+                    <a href="">
+                        <i data-lucide="settings"></i>
+                        <span>Configurações</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="">
+                        <i data-lucide="circle-help"></i>
+                        <span>Ajuda</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <aside class="card">
+            <nav class="rocket">
+                <i data-lucide="rocket"></i>
+            </nav>
+            <span class="desc">Sua produtividade em outro nível!</span>
+
+            <button class="explorar">
+                Explorar recursos
+                <i data-lucide="chevron-right"></i>
+            </button>
+        </aside>
+    </div>
+    <div class="container">
+
+        <div class="topo">
+            <div class="pesquisa">
+                <i data-lucide="search"></i>
+                <input class="input-pesquisa" type="text" placeholder="Buscar no Nexus...">
+            </div>
+
+            <div class="items-header">
+                <i data-lucide="bell"></i>
+                <img class="img-perfil" src="./Assets/IMG/perfil.png" alt="perfil">
+                <i data-lucide="chevron-down"></i>
+            </div>
+        </div>
+
+        <div class="bem-vindo">
+            <span class="titulo">Olá, Desenvolvedor! 👋</span>
+            <span class="subtitulo">Aqui está um resumo da sua produtividade hoje.</span>
+        </div>
+
+        <div class="items-1">
+            <div class="items-11">
+                <i class="icon-taf" data-lucide="check-square"></i>
+                <div class="texto-items">
+                    <span class="t1">Tarefas Totais</span>
+                    <span class="t2">24</span>
+                </div>
+            </div>
+            <div class="items-11">
+                <i class="icon-proj" data-lucide="folder-kanban"></i>
+                <div class="texto-items">
+                    <span class="t1">Projetos Ativos</span>
+                    <span class="t2">5</span>
+                </div>
+            </div>
+            <div class="items-11">
+                <i class="icon-meta" data-lucide="target"></i>
+                <div class="texto-items">
+                    <span class="t1">Metas do Mês</span>
+                    <span class="t2">80%</span>
+                </div>
+            </div>
+            <div class="items-11">
+                <i class="icon-hora" data-lucide="clock"></i>
+                <div class="texto-items">
+                    <span class="t1">Horas de Foco</span>
+                    <span class="t2">42h</span>
+                </div>
+            </div>
+        </div>
+        <div class="items-2">
+
+            <div class="grafico">
+                <h2>Produtividade</h2>
+                <canvas id="grafico-produtividade"></canvas>
+            </div>
+
+            <div class="grafico">
+                <h2>Distribuição de tarefas</h2>
+                <canvas id="grafico-tarefas"></canvas>
+            </div>
+
+        </div>
+        <div class="items-3">
+            <div class="minhas-tarefas">
+                <nav class="header-mt">
+                    <i class="icon-trf" data-lucide="check-square"></i>
+                    <span class="titulo-mt">Minhas Tarefas</span>
+                    <button class="nova-taf">
+                        <i data-lucide="plus"></i>
+                        Nova Tarefa
+                    </button>
+                </nav>
+                <nav class="body-mt">
+                    <nav class="items-tarefa">
+                        <input type="checkbox" name="" id="">
+                        <span class="name-tarefa">Aaaaaaa</span>
+                        <span class="nivel-alta">Alta</span>
+                        <div class="data-tarefa">
+                            <i data-lucide="calendar-days"></i>
+                            <span class="dia">Hoje</span>
+                            <i class="pontos" data-lucide="ellipsis-vertical"></i>
+                        </div>
+                    </nav>
+
+                    <nav class="items-tarefa">
+                        <input type="checkbox" name="" id="">
+                        <span class="name-tarefa">Aaaaaaa</span>
+                        <span class="nivel-media">Média</span>
+                        <div class="data-tarefa">
+                            <i data-lucide="calendar-days"></i>
+                            <span class="dia">Hoje</span>
+                            <i class="pontos" data-lucide="ellipsis-vertical"></i>
+                        </div>
+                    </nav>
+
+                    <nav class="items-tarefa">
+                        <input type="checkbox" name="" id="">
+                        <span class="name-tarefa">Aaaaaaa</span>
+                        <span class="nivel-baixa">Baixa</span>
+                        <div class="data-tarefa">
+                            <i data-lucide="calendar-days"></i>
+                            <span class="dia">Hoje</span>
+                            <i class="pontos" data-lucide="ellipsis-vertical"></i>
+                        </div>
+                    </nav>
+
+                </nav>
+            </div>
+            <div class="recentes">
+                <div class="header-recentes">
+                    <i data-lucide="activity" class="icon-recentes"></i>
+                    <span class="titulo-recentes">Atividades Recentes</span>
+                    <nav class="ver-mais">
+                        <span class="name-mais">Ver todas</span>
+                        <i data-lucide="chevron-right" class="pontos"></i>
+                    </nav>
+                </div>
+
+                <div class="atividade">
+                    <i class="icon-taf1" data-lucide="check-circle-2"></i>
+                    <span class="descricao-atividade">Finalizar protótipo do Nexus</span>
+
+                    <span class="tempo-atividade">Há 10 min</span>
+                </div>
+
+                <div class="atividade">
+                    <i class="icon-taf2" data-lucide="folder-plus"></i>
+                    <span class="descricao-atividade">Projeto criado</span>
+
+                    <span class="tempo-atividade">Há 1 hora</span>
+                </div>
+
+                <div class="atividade">
+                    <i class="icon-taf3" data-lucide="calendar-check"></i>
+                    <span class="descricao-atividade">Prazo atualizado</span>
+
+                    <span class="tempo-atividade">Há 3 horas</span>
+                </div>
+
+                <div class="atividade">
+                    <i class="icon-taf4" data-lucide="file-plus"></i>
+                    <span class="descricao-atividade">Nova anotação</span>
+
+                    <span class="tempo-atividade">Ontem</span>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+        <span>© 2026 NEXUS. Todos os direitos reservados.</span>
+
+        <div class="links-footer">
+            <a href="#">Privacidade</a>
+            <a href="#">Termos de uso</a>
+            <a href="#">Ajuda</a>
+        </div>
+    </footer>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

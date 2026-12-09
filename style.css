@@ -1,0 +1,1065 @@
+body{
+    display: flex;
+    font-family: 'Montserrat', sans-serif;
+    padding: 0;
+    margin: 0;
+    background-color: #0b0c18;
+}
+
+/*menu*/
+
+.menu {
+    width: 250px;
+    min-width: 250px;
+    height: 100vh;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    background: #111224;
+    border-right: 1px solid #a0a5b550;
+
+    z-index: 1000;
+}
+header{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.img-logo {
+    width: 50px;
+    height: auto;
+}
+
+.name{
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 25px;
+    padding: 10px;
+}
+
+.items{
+    margin-top: 20px;
+    width: 85%;
+}
+.items ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.items a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px;
+    text-decoration: none;
+
+    color: #A0A5B5;
+    border-radius: 8px;
+}
+
+.items a svg {
+    width: 20px;
+    height: 20px;
+    stroke-width: 2;
+}
+
+.items a.ativo {
+    background-color: #7C5CFC25;
+    border: 1px solid #a78bfa4d;
+    color: #A78BFA;
+}
+
+hr{
+    border: none;
+    height: 1px;
+    background-color: #a0a5b550;
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #111224;
+    border: 1px solid #a0a5b550;
+    border-radius: 10px;
+    margin: 0 25px;
+    
+
+    gap: 10px;
+    padding: 15px;
+}
+
+
+.rocket svg {
+    width: 40px;
+    height: auto;
+    color: #4f46e5;
+}
+
+
+.desc {
+    text-align: center;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+.explorar {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    
+
+    padding: 10px 12px;
+
+    background: #4f46e5;
+    border: 1px solid #7C5CFC50;
+    border-radius: 8px;
+
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.explorar svg {
+    width: 16px;
+    height: 16px;
+    color: #ffffff;
+    transition: transform 0.2s ease;
+}
+
+.explorar:hover {
+    background: #7C5CFC30;
+    border-color: #7C5CFC;
+}
+
+.explorar:hover svg {
+    transform: translateX(3px);
+}
+
+
+/*menu*/
+
+.container {
+    width: calc(100% - 250px);
+    min-height: 100vh;
+    margin-left: 250px;
+    padding-top: 75px;
+    box-sizing: border-box;
+
+    background: #0b0c18;
+}
+
+/*topo-pesquisa*/
+
+.topo {
+    position: fixed;
+    top: 0;
+    left: 250px;
+    right: 0;
+
+    height: 75px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 25px;
+    background: #0b0c18;
+    border-bottom: 1px solid #a0a5b530;
+
+    z-index: 999;
+}
+.pesquisa{
+    display: flex;
+    align-items: center;
+    border: 1px solid #a0a5b550;
+    background-color: #111224;
+    border-radius: 10px;
+    padding: 8px;
+    gap: 5px;
+    margin-left: 20px;
+}
+
+.pesquisa svg {
+    width: 20px;
+    height: auto;
+    stroke-width: 2px;
+    color: #A0A5B5;
+}
+
+.input-pesquisa{
+    background-color: transparent;
+    border: none;
+    width: 600px;
+    font-family: inherit;
+}
+
+.input-pesquisa::placeholder{
+    color: #A0A5B5;
+}
+
+.input-pesquisa:focus{
+    outline: none;
+    color: #A0A5B5;
+}
+
+.items-header{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.items-header svg{
+    width: 20px;
+    height: auto;
+    stroke-width: 2px;
+    color: #A0A5B5;
+}
+.img-perfil{
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid #a0a5b550;
+}
+
+/*topo-pesquisa*/
+
+.bem-vindo{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    gap: 5px;
+}
+
+.titulo{
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.subtitulo{
+    color: #A0A5B5;
+    font-size: 15px;
+}
+
+.items-1{
+    display: grid ;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    padding: 0 20px;
+    
+}
+.items-11{
+    min-width: 0;
+    box-sizing: border-box;
+    background-color: #111224;
+    border: 1px solid #a0a5b550;
+    border-radius: 8px;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.texto-items{
+    display: flex;
+    flex-direction: column;
+}
+
+.t1{
+    color: #A0A5B5;
+    font-size: 15px;
+}
+
+.t2{
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 600;
+}
+.items-11 svg {
+    width: 25px;
+    height: auto;
+    stroke-width: 2px;
+    padding: 10px;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+.icon-taf{
+    color: #A78BFA;
+    background-color: #7C5CFC25;
+}
+
+.icon-proj{
+    color: #8ffa8b;
+    background-color: #5cfc7f25;
+}
+
+.icon-meta{
+    color: #fa8b8b;
+    background-color: #fc5c5c25;
+}
+
+.icon-hora{
+    color: #8bc1fa;
+    background-color: #5cb9fc25;
+}
+
+.items-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 20px 20px 0;
+}
+
+.grafico{
+    background-color: #111224;
+    border: 1px solid #a0a5b550;
+    border-radius: 10px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.grafico h2 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.items-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 20px;
+}
+
+
+.minhas-tarefas{
+    background-color: #111224;
+    border: 1px solid #a0a5b550;
+    border-radius: 10px;
+    padding: 10px;
+    min-width: 0;
+}
+
+.header-mt{
+   display: flex;
+   align-items: center;
+   gap: 10px;
+   margin-bottom: 10px;
+}
+
+.titulo-mt{
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.nova-taf{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    margin-left: auto;
+    margin-right: 10px;
+
+    padding: 6px 13px;
+
+    background: #4f46e5;
+    border: 1px solid #8B72FF;
+    border-radius: 8px;
+
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.nova-taf svg{
+    width: 18px;
+    height: auto;
+    stroke-width: 2.2px;
+}
+
+.nova-taf:hover {
+    background: #6A49E8;
+    box-shadow: 0 4px 15px #7C5CFC35;
+    transform: translateY(-1px);
+}
+
+.icon-trf{
+    width: 18px;
+    height: auto;
+    stroke-width: 2px;
+    padding: 8px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    color: #8ffa8b;
+    background-color: #5cfc7f25;
+}
+
+.items-tarefa{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.name-tarefa{
+    color: #A0A5B5 ;
+    flex: 1;
+    min-width: 0;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none; /* Compatibilidade com navegadores antigos */
+  
+  width: 20px;
+  height: 20px;
+  min-width: 20px;      /* Impede de ficar menor que 20px */
+  min-height: 20px;     /* Impede de achatar na altura */
+  flex-shrink: 0;  
+  border: 2px solid #888888; /* Cor da borda desmarcado */
+  border-radius: 50%;        /* Deixa perfeitamente redondo */
+  cursor: pointer;
+  
+  display: inline-grid;
+  place-content: center;     /* Centraliza o ícone de check no meio */
+  transition: 0.2s;
+}
+
+/* Cor de fundo e borda quando estiver marcado */
+input[type="checkbox"]:checked {
+  background-color: #4f46e5;
+  border-color: #4f46e5;
+}
+
+/* Desenha o sinal de "certo" (✓) branco quando marcado */
+input[type="checkbox"]:checked::after {
+  content: "";
+  width: 5px;
+  height: 10px;
+  border: solid #ffffff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  margin-bottom: 2px;
+}
+
+.items-tarefa span {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Quando o checkbox estiver marcado (:checked), risca o label logo ao lado (+) */
+.items-tarefa input[type="checkbox"]:checked + span {
+  text-decoration: line-through; /* Risca o texto no meio */
+  color: #888888;                /* Opcional: deixa o texto cinza para dar efeito de concluído */
+}
+
+.nivel-alta,
+.nivel-media,
+.nivel-baixa {
+    width: 65px;
+    box-sizing: border-box;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    padding: 5px 8px;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.nivel-alta{
+    color: #fa8b8b;
+    background-color: #fc5c5c25;
+}
+
+.nivel-media{
+    color: #faf18b;
+    background-color: #fcf95c25;
+}
+
+.nivel-baixa{
+    color: #8ffa8b;
+    background-color: #5cfc7f25;
+}
+
+.data-tarefa{
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 10px;
+}
+
+.data-tarefa svg{
+    width: 20px;
+    height: auto;
+    stroke-width: 2px;
+    color: #A0A5B5;
+}
+
+.dia{
+    color: #A0A5B5;
+    margin-left: 5px;
+    margin-right: 30px;
+}
+
+.pontos {
+    cursor: pointer;
+    margin-left: 15px;
+}
+
+.recentes{
+    background-color: #111224;
+    border: 1px solid #a0a5b550;
+    border-radius: 10px;
+    padding: 10px;
+    min-width: 0;
+}
+
+.icon-recentes{
+   width: 18px;
+    height: auto;
+    stroke-width: 2px;
+    padding: 8px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    color: #e98bfa;
+    background-color: #f45cfc25;
+}
+.titulo-recentes{
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.header-recentes{
+    display: flex;
+   align-items: center;
+   gap: 10px;
+   margin-bottom: 10px;
+}
+
+.ver-mais{
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 10px;
+    color: #5c37f3;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.ver-mais svg{
+    width: 20px;
+    height: auto;
+    stroke-width: 2px;
+    margin-left: -2px;
+}
+
+.atividade{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 0;
+    transition: background-color 0.2s;
+    border-radius: 6px;
+}
+
+.atividade:hover {
+    background-color: #ffffff08;
+}
+
+.atividade + .atividade {
+    border-top: 1px solid #a0a5b530;
+}
+
+.atividade svg {
+    width: 15px;
+    height: auto;
+    stroke-width: 2px;
+    padding: 5px;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.icon-taf1{
+    color: #8bf3fa;
+    background-color: #5cfcf925;
+}
+
+.icon-taf2{
+    color: #fa8b8b;
+    background-color: #fc5c5c25;   
+}
+
+.icon-taf3{
+    color: #ebfa8b;
+    background-color: #dcfc5c25;
+}
+
+.icon-taf4{
+    color: #c18bfa;
+    background-color: #bc5cfc25;
+}
+
+
+.descricao-atividade{
+    color: #888888;
+    margin-left: 10px;
+}
+
+.tempo-atividade{
+    color: #A0A5B5;
+    margin-left: auto;
+    margin-right: 10px;
+    font-size: 13px;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #a0a5b550;
+    padding: 20px;
+    margin-top: 10px;
+    color: #A0A5B5;
+    font-size: 12px;
+}
+
+.links-footer {
+    display: flex;
+    gap: 20px;
+}
+
+.links-footer a {
+    color: #A0A5B5;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.links-footer a:hover {
+    color: #A78BFA;
+}
+
+.header-tarefas{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px;
+}
+
+.text-taf{
+    display: flex;
+    flex-direction: column;
+}
+.nova-tarefa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    margin-left: auto;
+    margin-right: 10px;
+
+    padding: 11px 18px;
+
+    background: #4f46e5;
+    border: 1px solid #8B72FF;
+    border-radius: 8px;
+
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.nova-tarefa svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 2.2;
+}
+
+.nova-tarefa:hover {
+    background: #6A49E8;
+    box-shadow: 0 4px 15px #7C5CFC35;
+    transform: translateY(-1px);
+}
+
+.icon-tarefa {
+    width: 25px;
+    height: auto;
+    stroke-width: 2px;
+    padding: 10px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    color: #8bfa8b;
+    background-color: #5cfc6925;
+}
+
+.indicadores{
+    display: grid ;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    padding: 0 20px;
+    
+}
+.items-taf{
+    min-width: 0;
+    box-sizing: border-box;
+    background-color: #111224;
+    border: 1px solid #a0a5b550;
+    border-radius: 8px;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.items-taf svg {
+    width: 25px;
+    height: auto;
+    stroke-width: 2px;
+    padding: 10px;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+.icon-tot-taf{
+    color: #A78BFA;
+    background-color: #7C5CFC25;
+}
+
+.icon-pen-taf{
+    color: #e6fa8b;
+    background-color: #f1fc5c25;
+}
+
+.icon-and-taf{
+    color: #8bc1fa;
+    background-color: #5cb9fc25;
+}
+
+.icon-con-taf{
+    color: #8bfa94;
+    background-color: #5cfc7125;
+}
+
+
+/* PESQUISA E FILTROS */
+
+.area-filtros {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.pesquisa-tarefas {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #111224;
+    border: 1px solid #a0a5b550;
+    border-radius: 8px;
+    padding: 0 15px;
+    height: 42px;
+    flex: 1;
+    min-width: 180px;
+}
+
+.pesquisa-tarefas svg {
+    width: 20px;
+    height: auto;
+    stroke-width: 2px;
+    color: #a0a5b5;
+}
+.pesquisa-tarefas i {
+    width: 18px;
+    color: #a0a5b5;
+}
+
+.pesquisa-tarefas input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #f5f5f7;
+    width: 100%;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.pesquisa-tarefas input::placeholder {
+    color: #a0a5b5;
+}
+
+.filtros {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: #111224;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+.filtro {
+    background: transparent;
+    border: none;
+    color: #a0a5b5;
+    padding: 9px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.filtro:hover {
+    color: #f5f5f7;
+}
+
+.filtro.ativo {
+    background: #7c5cfc;
+    color: #fff;
+}
+
+.btn-filtros {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #111224;
+    border: 1px solid #a0a5b550;
+    color: #f5f5f7;
+    border-radius: 8px;
+    height: 42px;
+    padding: 0 15px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-filtros i {
+    width: 17px;
+}
+
+
+/* LISTA DE TAREFAS */
+
+.lista-tarefas {
+    background: #111224;
+    border: 1px solid #a0a5b550;
+    border-radius: 10px;
+    margin: 0 20px 20px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.cabecalho-lista {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.cabecalho-lista h2 {
+    color: #f5f5f7;
+    font-size: 17px;
+    margin: 0;
+}
+
+.cabecalho-lista span {
+    color: #a0a5b5;
+    font-size: 12px;
+}
+
+.linha-tabela {
+    display: grid;
+    grid-template-columns: minmax(220px, 2fr) 1fr 0.8fr 0.7fr 40px;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 10px;
+    border-bottom: 1px solid #a0a5b525;
+}
+
+.cabecalho-tabela {
+    color: #a0a5b5;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding-top: 10px;
+    padding-bottom: 12px;
+}
+
+.info-tarefa {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.info-tarefa h3 {
+    color: #f5f5f7;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0 0 5px;
+}
+
+.info-tarefa p {
+    color: #a0a5b5;
+    font-size: 11px;
+    margin: 0;
+}
+
+.status-tarefa {
+    width: 9px;
+    height: 9px;
+    min-width: 9px;
+    border-radius: 50%;
+}
+
+.status-tarefa.pendente {
+    background: #a0a5b5;
+}
+
+.status-tarefa.andamento {
+    background: #6366f1;
+}
+
+.status-tarefa.concluida {
+    background: #36c98f;
+}
+
+.projeto-tarefa {
+    color: #a0a5b5;
+    font-size: 12px;
+}
+
+.prioridade {
+    width: 65px;
+    box-sizing: border-box;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    padding: 5px 8px;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.prioridade.alta {
+    color: #fa8b8b;
+    background-color: #fc5c5c25;
+}
+
+.prioridade.media {
+    color: #faf18b;
+    background-color: #fcf95c25;
+}
+
+.prioridade.baixa {
+    color: #8ffa8b;
+    background-color: #5cfc7f25;
+}
+
+.prazo-tarefa {
+    color: #a0a5b5;
+    font-size: 12px;
+}
+
+.acao-tarefa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: #a0a5b5;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.acao-tarefa:hover {
+    background: #ffffff10;
+    color: #f5f5f7;
+}
+
+.acao-tarefa i {
+    width: 18px;
+}
+
+
+/* PAGINAÇÃO */
+
+.paginacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+
+.paginacao > span {
+    color: #a0a5b5;
+    font-size: 12px;
+}
+
+.controles-paginacao {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.pagina,
+.pagina-seta {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    border: 1px solid #a0a5b530;
+    background: transparent;
+    color: #a0a5b5;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.pagina.ativo {
+    background: #7c5cfc;
+    border-color: #7c5cfc;
+    color: #fff;
+}
+
+.pagina:hover,
+.pagina-seta:hover {
+    border-color: #7c5cfc;
+    color: #fff;
+}
